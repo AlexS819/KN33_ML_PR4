@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Голосовий Асистент AI</title>
+  <meta name="description" content="Інтелектуальний голосовий асистент на базі GPT-3.5">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>AI Voice Assistant</h1>
+      <p class="subtitle">Ваш персональний інтелектуальний помічник</p>
+    </header>
+
+    <main class="assistant-card">
+      <div class="visualizer-container">
+        <div id="status-ring" class="ring"></div>
+        <button id="buttonGo" class="mic-button" aria-label="Почати розмову">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+            <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="chat-display">
+        <div class="message-box user-message">
+          <span class="label">Ви запитали:</span>
+          <p id="question">Натисніть на мікрофон, щоб почати...</p>
+        </div>
+        
+        <div class="message-box assistant-message">
+          <span class="label">Відповідь асистента:</span>
+          <p id="answer">Тут з'явиться відповідь AI</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="buttonStop" class="stop-button">Зупинити</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 AI Voice Assistant. Усі права захищені.</p>
+    </footer>
+  </div>
+
+  <script src="js/axios_lib.js"></script>
+  <script src="js/api-key.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
